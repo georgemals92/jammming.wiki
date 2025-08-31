@@ -18,6 +18,7 @@
 > https://www.codecademy.com/paths/web-development/tracks/front-end-applications-with-react/modules/react-development-setup-and-ravenous-part-1/informationals/ready-react-developer-tools
 
 # Set up Git versioning / Github repository
-* Github repository: https://github.com/georgemals92/jammming
+* Create Git repository `git init`
+* Sync remote origin for Github repository `git remote add origin https://github.com/georgemals92/jammming`
 * Resources: 
 > https://education.github.com/git-cheat-sheet-education.pdf
