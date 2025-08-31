@@ -4,7 +4,7 @@
 * Check node version (node -v) and npm version (npm -v)
 > Node v22.17.1
 > npm v10.9.2
-*  Boilerplate setup with vite (npm create vite@latest jammming --template react)
+*  Boilerplate setup with vite `npm create vite@latest jammming -- --template react`
 *  Initialize app
 > cd jammming
 > npm install
