@@ -10,8 +10,11 @@
 > https://www.codecademy.com/paths/build-web-apps-with-react/tracks/bwa-intro-to-react/modules/ravenous-part-one/articles/how-to-create-a-react-app
 > https://www.codecademy.com/projects/practice/create-prj-components
 
-# Set up React Dev Tools (Pending)
+# Set up React Dev Tools
+* Use Chrome dev tools - components and profiler
+* To see the elements within a component go to - Components > Settings > Component > Disable filter: Type equals DOM nodes)
 * Resources:
+> https://react.dev/learn/react-developer-tools
 > https://www.codecademy.com/paths/web-development/tracks/front-end-applications-with-react/modules/react-development-setup-and-ravenous-part-1/informationals/ready-react-developer-tools
 
 # Set up Git versioning / Github repository
