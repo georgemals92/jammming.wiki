@@ -1,7 +1,7 @@
 # Set up local environment
- * Create jammming folder for project (mkdir jammming)
-* Locate folder using Git Bash (cd jammming)
-* Check node version (node -v) and npm version (npm -v)
+ * Create jammming folder for project `mkdir jammming`
+* Locate folder using Git Bash `cd jammming`
+* Check node version `node -v` and npm version `npm -v`
 > Node v22.17.1
 > npm v10.9.2
 *  Boilerplate setup with vite `npm create vite@latest jammming -- --template react`
