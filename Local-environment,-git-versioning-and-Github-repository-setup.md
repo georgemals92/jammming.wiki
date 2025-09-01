@@ -11,7 +11,11 @@
 > https://www.codecademy.com/projects/practice/create-prj-components
 
 # Import and set up React Router DOM
+* `npm install`
 * `npm install --save react-router-dom@6` on the command line - v6 for educational purposes
+
+# Dependencies
+* Check json.package and json.package.lock files
 
 # Set up React Dev Tools
 * Use Chrome dev tools - components and profiler
