@@ -10,6 +10,9 @@
 > https://www.codecademy.com/paths/build-web-apps-with-react/tracks/bwa-intro-to-react/modules/ravenous-part-one/articles/how-to-create-a-react-app
 > https://www.codecademy.com/projects/practice/create-prj-components
 
+# Import and set up React Router DOM
+* `npm install --save react-router-dom@6` on the command line - v6 for educational purposes
+
 # Set up React Dev Tools
 * Use Chrome dev tools - components and profiler
 * To see the elements within a component go to - Components > Settings > Component > Disable filter: Type equals DOM nodes)
