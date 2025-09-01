@@ -13,6 +13,7 @@
 # Import and set up React Router DOM
 * `npm install`
 * `npm install --save react-router-dom@6` on the command line - v6 for educational purposes
+* Imports: `import { RouterProvider, createBrowserRouter, createRoutesFromElements, Route } from 'react-router-dom';` --> createRoutesFromElements to use router with JSX.
 
 # Dependencies
 * Check json.package and json.package.lock files
